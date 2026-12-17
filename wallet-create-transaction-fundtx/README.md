@@ -10,7 +10,7 @@ Corpus: qa-assets baa05e498d (Sat Sep 19 07:19:29 2026 +0200), replayed once on 
 | master | 65.31% | 29/40 | 51.94%      |
 | this branch | 81.78% | 36/40 | 65.86% |
 
-HTML: [before](before/index.html) · [after](after/index.html) · per-function: [before](before-functions.txt) · [after](after-functions.txt)
+HTML report: [before](https://frankomosh.github.io/fuzz-coverage/wallet-create-transaction-fundtx/before/) · [after](https://frankomosh.github.io/fuzz-coverage/wallet-create-transaction-fundtx/after/) · per-function: [before](https://frankomosh.github.io/fuzz-coverage/wallet-create-transaction-fundtx/before-functions.txt) · [after](https://frankomosh.github.io/fuzz-coverage/wallet-create-transaction-fundtx/after-functions.txt)
 
 ## Hand-written mutants in src/wallet/spend.cpp
 
