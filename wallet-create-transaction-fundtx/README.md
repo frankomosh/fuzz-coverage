@@ -12,9 +12,7 @@ Corpus: qa-assets baa05e498d (Sat Sep 19 07:19:29 2026 +0200), replayed once on 
 
 HTML report: [before](https://frankomosh.github.io/fuzz-coverage/wallet-create-transaction-fundtx/before/) · [after](https://frankomosh.github.io/fuzz-coverage/wallet-create-transaction-fundtx/after/) · per-function: [before](https://frankomosh.github.io/fuzz-coverage/wallet-create-transaction-fundtx/before-functions.txt) · [after](https://frankomosh.github.io/fuzz-coverage/wallet-create-transaction-fundtx/after-functions.txt)
 
-## Hand-written mutants in src/wallet/spend.cpp
-
-Each change below was planted on its own, then the qa-assets corpus was replayed. Master's harness catches none of them.
+## Hand-crafted mutants in src/wallet/spend.cpp
 
 **Preselected inputs in reverse order.** Caught by `assert(!last_pos || *last_pos < *pos)`.
 
